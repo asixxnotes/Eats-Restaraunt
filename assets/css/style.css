@@ -4,12 +4,13 @@
 
 body {
   font-size: 16px;
-  font-family: Montserrat, sans-serif;
+  font-family:
+    Montserrat,
+    Poppins sans-serif;
 }
 
 .centerWrapper {
   max-width: 2000px;
-  height: 100vh;
   margin: 0 auto;
   padding: 0 20px 0;
 }
@@ -102,7 +103,7 @@ nav a:hover {
 
 .delivery,
 .menu {
-  min-width: 250px;
+  min-width: 270px;
   border-radius: 30px;
   padding: 16px 0;
   color: #ffffff;
@@ -117,4 +118,60 @@ nav a:hover {
 .menu:hover {
   background-color: #fa4a0c;
   border: none;
+}
+
+.works-title {
+  color: #000000;
+  font-family: Poppins;
+  opacity: 80%;
+  font-weight: 600;
+  font-size: 2.75rem;
+  line-height: 36px;
+  text-align: center;
+  margin: 70px 0;
+}
+
+.step-creating,
+.step-exploring {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 100px;
+  flex-wrap: wrap;
+}
+
+.step-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7px;
+}
+
+.step-subtitle {
+  font-family: Montserrat;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 36px;
+  color: #fa4a0c;
+}
+
+.step-title {
+  max-width: 550px;
+  font-family: Montserrat;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 57px;
+  padding: 10px 0;
+  gap: 10px;
+  color: #252b42;
+}
+
+.step-description {
+  max-width: 470px;
+  font-family: Montserrat;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 38px;
+  padding: 10px 0;
+  gap: 10px;
+  color: #737373;
 }
