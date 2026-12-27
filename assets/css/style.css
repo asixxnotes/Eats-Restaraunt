@@ -8,7 +8,8 @@ body {
 }
 
 .centerWrapper {
-  max-width: 1300px;
+  max-width: 2000px;
+  height: 100vh;
   margin: 0 auto;
   padding: 0 20px 0;
 }
@@ -19,7 +20,7 @@ nav {
 }
 
 header {
-  min-height: 156px;
+  min-height: 160px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -44,4 +45,76 @@ nav a {
 
 nav a:hover {
   color: #fa4a0c;
+}
+
+.intro {
+  min-height: 700px;
+  background-image: url("/assets/images/meal.jpg");
+  background:
+    linear-gradient(rgba(23, 16, 16, 0.6), rgba(23, 16, 16, 0.6)),
+    url(/assets/images/meal.jpg) center / cover;
+  background-repeat: no-repeat;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 70px;
+}
+
+.intro-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.intro-subtitle,
+.intro-description {
+  font-size: 1.5rem;
+  color: #f6f6f6;
+  line-height: 38px;
+}
+
+.intro-subtitle {
+  font-weight: 700;
+}
+
+.intro-description {
+  font-weight: 500;
+}
+
+.intro-title {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 3.625rem;
+  font-family: Poppins;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 80px;
+}
+
+.intro-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 100px;
+}
+
+.delivery,
+.menu {
+  min-width: 250px;
+  border-radius: 30px;
+  padding: 16px 0;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 36px;
+  border: 1px solid white;
+  background: none;
+}
+
+.delivery:hover,
+.menu:hover {
+  background-color: #fa4a0c;
+  border: none;
 }
