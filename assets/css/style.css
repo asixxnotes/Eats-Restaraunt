@@ -16,11 +16,13 @@ body {
 }
 
 header,
-nav {
+nav,
+footer {
   flex-wrap: wrap;
 }
 
-header {
+header,
+footer {
   min-height: 160px;
   display: flex;
   justify-content: space-between;
@@ -50,7 +52,6 @@ nav a:hover {
 
 .intro {
   min-height: 700px;
-  background-image: url("/assets/images/meal.jpg");
   background:
     linear-gradient(rgba(23, 16, 16, 0.6), rgba(23, 16, 16, 0.6)),
     url(/assets/images/meal.jpg) center / cover;
@@ -101,8 +102,8 @@ nav a:hover {
   gap: 100px;
 }
 
-.delivery,
-.menu {
+.intro-delivery,
+.intro-menu {
   min-width: 270px;
   border-radius: 30px;
   padding: 16px 0;
@@ -114,8 +115,10 @@ nav a:hover {
   background: none;
 }
 
-.delivery:hover,
-.menu:hover {
+.intro-delivery:hover,
+.intro-menu:hover,
+.order-playstore:hover,
+.order-appstore:hover {
   background-color: #fa4a0c;
   border: none;
 }
@@ -135,8 +138,16 @@ nav a:hover {
 .step-exploring {
   display: flex;
   justify-content: space-around;
-  margin-bottom: 100px;
+}
+
+.step-creating {
   flex-wrap: wrap;
+  margin-bottom: 100px;
+}
+
+.step-exploring {
+  flex-wrap: wrap-reverse;
+  margin-bottom: 190px;
 }
 
 .step-content {
@@ -174,4 +185,86 @@ nav a:hover {
   padding: 10px 0;
   gap: 10px;
   color: #737373;
+}
+
+.order {
+  max-height: 700px;
+  min-height: 520px;
+  background:
+    linear-gradient(rgba(37, 43, 66, 0.4), rgba(37, 43, 66, 0.4)),
+    url(/assets/images/order.png) center / cover;
+  background-repeat: no-repeat;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 70px;
+  margin-bottom: 80px;
+}
+
+.order-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-title {
+  color: #ffffff;
+  font-family: Montserrat;
+  font-size: 2.5rem;
+  line-height: 57px;
+  font-weight: 700;
+  padding: 10px;
+}
+
+.order-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.order-description {
+  color: #ffffff;
+  font-family: Montserrat;
+  font-size: 1.5rem;
+  line-height: 38px;
+  font-weight: 500;
+}
+
+.order-playstore,
+.order-appstore {
+  font-family: Montserrat;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 28px;
+  color: #ffffff;
+  border-radius: 10px;
+  border: 1px solid white;
+  background: none;
+}
+
+.order-playstore {
+  min-width: 150px;
+  max-width: 210px;
+  padding: 18px 31px;
+}
+
+.order-appstore {
+  max-width: 250px;
+  min-width: 200px;
+  padding: 16px 45px;
+}
+
+footer {
+  padding: 0 100px;
+}
+
+.footer-text {
+  color: #5c5c5c;
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 0.75rem;
+  line-height: 18px;
 }
