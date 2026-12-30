@@ -4,36 +4,34 @@
 
 body {
   font-size: 16px;
-  font-family:
-    Montserrat,
-    Poppins sans-serif;
+  font-family: Montserrat, Poppins, sans-serif;
 }
 
 .centerWrapper {
-  max-width: 2000px;
+  max-width: 1500px;
   margin: 0 auto;
   padding: 0 20px 0;
 }
 
-header,
-nav,
-footer {
+.header,
+.nav,
+.footer {
   flex-wrap: wrap;
 }
 
-header,
-footer {
+.header,
+.footer {
   min-height: 160px;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-img {
+.header-logo {
   margin-left: 30px;
 }
 
-nav {
+.nav {
   min-width: 280px;
   width: 50%;
   display: flex;
@@ -41,12 +39,12 @@ nav {
   gap: 20px;
 }
 
-nav a {
+.nav-link {
   color: #252b42;
   font-weight: 600;
 }
 
-nav a:hover {
+.nav-link:hover {
   color: #fa4a0c;
 }
 
@@ -64,14 +62,16 @@ nav a:hover {
   gap: 70px;
 }
 
-.intro-content {
+.intro-content,
+.order-content {
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
 
 .intro-subtitle,
-.intro-description {
+.intro-description,
+.order-description {
   font-size: 1.5rem;
   color: #f6f6f6;
   line-height: 38px;
@@ -95,7 +95,8 @@ nav a:hover {
   line-height: 80px;
 }
 
-.intro-actions {
+.intro-actions,
+.order-actions {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
@@ -104,7 +105,7 @@ nav a:hover {
 
 .intro-delivery,
 .intro-menu {
-  min-width: 270px;
+  min-width: 250px;
   border-radius: 30px;
   padding: 16px 0;
   color: #ffffff;
@@ -113,6 +114,7 @@ nav a:hover {
   line-height: 36px;
   border: 1px solid white;
   background: none;
+  margin-bottom: 10px;
 }
 
 .intro-delivery:hover,
@@ -167,23 +169,19 @@ nav a:hover {
 
 .step-title {
   max-width: 550px;
-  font-family: Montserrat;
   font-size: 2.5rem;
   font-weight: 700;
   line-height: 57px;
   padding: 10px 0;
-  gap: 10px;
   color: #252b42;
 }
 
 .step-description {
   max-width: 470px;
-  font-family: Montserrat;
   font-size: 1.5rem;
   font-weight: 500;
   line-height: 38px;
   padding: 10px 0;
-  gap: 10px;
   color: #737373;
 }
 
@@ -200,13 +198,7 @@ nav a:hover {
   flex-direction: column;
   justify-content: center;
   gap: 70px;
-  margin-bottom: 80px;
-}
-
-.order-content {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
+  margin-bottom: 20px;
 }
 
 .order-title {
@@ -219,17 +211,11 @@ nav a:hover {
 }
 
 .order-actions {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
   gap: 20px;
 }
 
 .order-description {
-  color: #ffffff;
   font-family: Montserrat;
-  font-size: 1.5rem;
-  line-height: 38px;
   font-weight: 500;
 }
 
@@ -247,21 +233,21 @@ nav a:hover {
 
 .order-playstore {
   min-width: 150px;
-  max-width: 210px;
   padding: 18px 31px;
 }
 
 .order-appstore {
-  max-width: 250px;
   min-width: 200px;
   padding: 16px 45px;
 }
 
-footer {
+.footer {
   padding: 0 100px;
 }
 
 .footer-text {
+  max-width: 300px;
+  min-width: 150px;
   color: #5c5c5c;
   font-family: Roboto;
   font-weight: 700;
